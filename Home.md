@@ -1,6 +1,6 @@
-### ### Modellazione bidet ceramica dolomite serie gemma 2 - modello j224
+Modellazione bidet ceramica dolomite serie gemma 2 - modello j224
 
-# # sono partito dalla creazione di un box e, seguendo le immagini di riferimento, ho modellato la forma del bidet
+sono partito dalla creazione di un box e, seguendo le immagini di riferimento, ho modellato la forma del bidet
 
 ![](https://github.com/Lorenzosala/labmod17_ex3/blob/master/img/tutorial/1.png)
 
